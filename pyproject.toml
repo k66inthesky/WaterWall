@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waterwall"
+version = "0.1.0"
+description = "WaterWall: Sui transaction firewall proxy for OpenClaw"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pysui>=0.95.0",
+  "httpx>=0.27.0"
+]
+
+[tool.setuptools]
+py-modules = ["waterwall"]

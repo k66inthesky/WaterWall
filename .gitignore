@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+
+# Virtual env
+venv/
+.venv/
+
+# Build artifacts
+build/
+dist/
+
+# Local wheels cache
+wheels/
+
+# Local tools
+.OpenClaw/
+OpenClaw/
+
+# OS
+.DS_Store
