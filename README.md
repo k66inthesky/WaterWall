@@ -1,5 +1,7 @@
 # WaterWall
 
+## Deprecated. Please see SuiSec (https://github.com/k66inthesky/SuiSec)
+
 **WaterWall** is a transaction firewall proxy for the Sui blockchain. It wraps `pysui` clients, intercepts every `execute` / `sign_and_execute` call, runs a **dry-run simulation** on-chain, and blocks suspicious transactions **before** they are submitted.
 
 Built as an [OpenClaw](OpenClaw/) plugin, WaterWall protects users whose AI agents interact with Sui — even when those agents are tricked by prompt-injection attacks.
